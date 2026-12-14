@@ -1,3 +1,4 @@
+<img width="2172" height="724" alt="Data Insights at Sunset" src="https://github.com/user-attachments/assets/44ec50e7-6ec0-4bc8-961d-adb8283a1273" />
 # Hi, I’m Sharul Mishra 👋
 
 **Customer Insights & Market Research Analyst | Voice of Customer | Data Analytics**
